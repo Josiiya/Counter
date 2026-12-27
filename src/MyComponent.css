@@ -1,0 +1,38 @@
+.counter {
+    max-width: 300px;
+    margin: 60px auto;
+    padding: 24px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.counter-text {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0 0 20px;
+}
+
+.btn {
+    margin: 0 6px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-add {
+    background-color: #2e7d32;
+}
+
+.btn-minus {
+    background-color: #c62828;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
