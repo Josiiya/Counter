@@ -1,32 +1,38 @@
-# React + TypeScript + Vite
+# Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple counter app that runs in your web browser. Click a button to count up or down.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Add** raises the count by 1.
+- **Minus** lowers the count by 1. The count can go below zero.
+- The number is **green** when the count is even (including 0) and **red** when it is odd.
+- The browser tab title shows the current count, so you can see it while on another tab.
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+You need [Node.js](https://nodejs.org/) version 20.19 or later in the 20.x line, or 22.12 or later.
 
-## Expanding the Oxlint configuration
+1. Open a terminal in the project folder.
+2. Install the required packages (first time only):
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+   ```bash
+   npm install
+   ```
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+3. Start the app:
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+   ```bash
+   npm run dev
+   ```
+
+4. Open the address shown in the terminal (usually <http://localhost:5173>) in your browser.
+
+To stop the app, press `Ctrl+C` in the terminal.
+
+## How to use
+
+1. The counter starts at **0**.
+2. Click **Add** or **Minus** to change the number.
+
+The count is not saved. Refreshing or closing the page resets it to 0.
